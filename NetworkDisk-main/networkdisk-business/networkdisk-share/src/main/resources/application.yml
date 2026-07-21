@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: @application.name@
+  config:
+    import: classpath:datasource.yml,classpath:cache.yml,classpath:rpc.yml
+server:
+  port: 8085
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+com:
+  disk:
+    share:
+      access-url-prefix: http://localhost:5173/share
+
+dubbo:
+  #  protocol:
+  #    port: 20889
+  application:
+    qos-port: 22223
